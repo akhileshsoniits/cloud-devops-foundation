@@ -2,6 +2,8 @@
 
 > Azure cloud services, architecture concepts and DevOps learning references.
 
+**Attribution:** This is a study fork of [SPSINGH3011/cloud-devops-foundation](https://github.com/SPSINGH3011/cloud-devops-foundation). Existing upstream materials are retained; the overview below is an organizing guide.
+
 A technical notebook for organizing Microsoft Azure services by architectural responsibility and connecting the concepts to infrastructure automation, security, delivery and operations.
 
 ## Areas covered
@@ -18,7 +20,7 @@ A technical notebook for organizing Microsoft Azure services by architectural re
 ## Repository contents
 
 - [Azure portal and service references](2026-01-19_Azure_Portal/)
-- Original categorized technical notes below.
+- Existing categorized technical notes below.
 
 [Back to portfolio](https://github.com/akhileshsoniits)
 
