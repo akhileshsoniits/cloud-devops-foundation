@@ -1,4 +1,31 @@
-# cloud-devops-foundation
+# Cloud & DevOps Foundation
+
+> Azure cloud services, architecture concepts and DevOps learning references.
+
+A technical notebook for organizing Microsoft Azure services by architectural responsibility and connecting the concepts to infrastructure automation, security, delivery and operations.
+
+## Areas covered
+
+| Architecture domain | Topics |
+| --- | --- |
+| Compute & application platform | VM, VMSS, App Service, Functions, ACI, AKS |
+| Network & connectivity | VNet, NSG, Application Gateway, Firewall, DNS, Private Link |
+| Data & storage | Storage accounts, Azure SQL, Cosmos DB |
+| Identity & governance | Microsoft Entra ID, RBAC, Key Vault, Azure Policy, tagging |
+| CI/CD & IaC | Azure DevOps, GitHub Actions, Terraform, ACR |
+| Observability & reliability | Azure Monitor, Log Analytics, Application Insights, Backup, Site Recovery |
+
+## Repository contents
+
+- [Azure portal and service references](2026-01-19_Azure_Portal/)
+- Original categorized technical notes below.
+
+[Back to portfolio](https://github.com/akhileshsoniits)
+
+---
+
+## Detailed learning notes
+
 This repository contains foundational cloud and DevOps patterns that I use as a baseline for designing and implementing production-grade infrastructure and CI/CD pipelines.
                   
                   
